@@ -33,7 +33,7 @@ jobs:
       #          NOUVEAU: ${{ inputs.nouveau || 'dvf_nievre_2026_s1.csv' }}
       - name: Executer le pipeline
         env: 
-            NOUVEAU:${{ inputs.nouveau || 'dvf_nievre_2026_s1.csv' }}
+            NOUVEAU: ${{ inputs.nouveau || 'dvf_nievre_2026_s1.csv' }}
         run: python pipeline_maj.py --nouveau "$NOUVEAU" --version-code "$GITHUB_SHA"
 
       # TODO 2 : une étape qui conserve pipeline_maj.yaml et resultat_pipeline.json,
